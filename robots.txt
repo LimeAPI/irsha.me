@@ -1,4 +1,15 @@
 User-agent: *
 Allow: /
+Disallow: /404.html
+
+# AI and answer-engine crawlers are welcome: the site is public by design.
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
 
 Sitemap: https://irsha.me/sitemap.xml

@@ -1,0 +1,14 @@
+{
+  "name": "Irsha Global",
+  "short_name": "Irsha",
+  "description": "Independent venture studio. Ideas become useful things.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#f1efe8",
+  "theme_color": "#f1efe8",
+  "icons": [
+    { "src": "assets/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
