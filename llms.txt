@@ -1,0 +1,26 @@
+# Irsha Global
+
+> Independent venture studio. Irsha Global builds its own companies (Talkingo, Mangodish, Lunitaa) and takes on a small number of outside projects each year: websites, business systems and applied AI with a person kept in the loop. Founded 2024 by Shabihul Quadri. Registered in Sheridan, Wyoming, USA, with desks in Cairo, India and Managua.
+
+## Services
+- [Website design & development](https://irsha.me/services/website-design/): clear, fast, search-ready sites. Typical pilot 2-4 weeks.
+- [Brand identity & logo](https://irsha.me/services/brand-identity/): logo, colour, type, guidelines, web and vector files.
+- [Branded business email (BIMI)](https://irsha.me/services/business-email-branding/): SPF, DKIM, DMARC and BIMI logo setup. Packages from $60 on Fiverr: https://www.fiverr.com/shabihul_qadri/add-branded-logo-to-your-business-email
+- [E-commerce store](https://irsha.me/services/ecommerce-store/): storefront, checkout, payments and shipping you own.
+- [AI assistants & automation](https://irsha.me/services/ai-automation/): support drafts, document workflows, knowledge assistants, always with a person in the loop.
+- [Business systems & dashboards](https://irsha.me/services/business-systems/): bookings, orders, payments, integrations and dashboards.
+- [All services](https://irsha.me/services/)
+
+## Pages
+- [Home](https://irsha.me/): what the studio is, its ventures, services and FAQ.
+- [Work](https://irsha.me/work.html): every project, with status. Two live, one in development, one client build, and this site.
+- [Digital & AI](https://irsha.me/digital.html): the practice for outside clients. Website first, systems next, AI last. Audit (3-5 days, fixed fee), pilot (2-4 weeks, fixed scope), build (6-12 weeks, staged delivery).
+- [Founder](https://irsha.me/qadri.html): Shabihul Quadri, ten years in e-commerce, apps and applied AI.
+
+## Ventures
+- [Talkingo](https://talkingo.ai): conversation practice for language learners, AI-powered. Live.
+- [Mangodish](https://mangodish.com): QR ordering, payments and a live kitchen display for restaurants. In development.
+- [Lunitaa](https://lunitaa.com): everyday apparel brand and storefront. Live.
+
+## Contact
+hello@irsha.me. Replies within two working days, usually sooner. Every desk answers on WhatsApp.
