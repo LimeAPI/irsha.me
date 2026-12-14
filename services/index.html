@@ -36,4 +36,15 @@
 <script src="/assets/config.js" defer></script>
 <script src="/assets/lead.js" defer></script>
 <script src="/assets/fx.js" defer></script>
+<script>
+const finePointer=window.matchMedia('(pointer:fine)').matches&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(finePointer){
+ const cursor=document.createElement('div');cursor.className='irsha-cursor';cursor.setAttribute('aria-hidden','true');cursor.innerHTML='<span></span>';document.body.appendChild(cursor);
+ let cx=0,cy=0,visible=false;
+ window.addEventListener('pointermove',e=>{cx=e.clientX;cy=e.clientY;cursor.style.transform=`translate3d(${cx}px,${cy}px,0)`;if(!visible){cursor.classList.add('is-visible');visible=true;}},{passive:true});
+ window.addEventListener('pointerdown',()=>cursor.classList.add('is-down'));
+ window.addEventListener('pointerup',()=>cursor.classList.remove('is-down'));
+ document.querySelectorAll('a,button,[role="button"]').forEach(el=>{el.addEventListener('pointerenter',()=>cursor.classList.add('is-hover'));el.addEventListener('pointerleave',()=>cursor.classList.remove('is-hover'));});
+}
+</script>
 </body></html>
