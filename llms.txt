@@ -16,7 +16,7 @@
 - [Home](https://irsha.me/): what the studio does, selected work, services and FAQ.
 - [Work](https://irsha.me/work.html): selected projects with their status.
 - [Digital & AI](https://irsha.me/digital.html): the practice for outside clients. Website first, systems next, AI last. Audit (3-5 days, fixed fee), pilot (2-4 weeks, fixed scope), build (6-12 weeks, staged delivery).
-- [Founder](https://irsha.me/qadri.html): Shabihul Quadri, ten years in e-commerce, apps and applied AI.
+- [Founder](https://irsha.me/qadri.html): Shabihul Quadri helps business owners with websites, online shops, AI tools, business advice and Egypt market entry. Ten years in online business.
 - [One Light-Day](https://irsha.me/lightday/): a custom bio page made by irsha.me for One Light-Day, a story and learning project about riding a beam of light to Voyager 1, one light-day from Earth (about 25.9 billion km, per NASA), and back in two days. Includes a to-scale view of the trip, an FAQ and support options paid through Stripe.
 - [Privacy](https://irsha.me/privacy.html), [Terms](https://irsha.me/terms.html), [Refunds](https://irsha.me/refund.html), [Support](https://irsha.me/support.html): legal and support pages.
 
