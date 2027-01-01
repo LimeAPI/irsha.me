@@ -108,4 +108,11 @@
     <priority>0.8</priority>
     <image:image><image:loc>https://irsha.me/assets/og-lightday.png</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://irsha.me/egypt/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://irsha.me/assets/og-egypt.png</image:loc></image:image>
+  </url>
 </urlset>

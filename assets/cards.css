@@ -1,0 +1,45 @@
+/* Irsha Global · design cards: drawn previews used instead of screenshots */
+.dc{margin:0;border:1px solid #d5d2c8;background:#fbfaf6;display:flex;flex-direction:column;min-width:0;color:#191a18;font-family:'DM Sans',Arial,sans-serif}
+.dc-body{flex:1;display:grid;place-items:center;align-content:center;min-height:360px;padding:clamp(20px,3vw,40px);background-image:radial-gradient(circle,#191a1814 1px,transparent 1.3px);background-size:14px 14px}
+.dc figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-top:1px solid #d5d2c8;font:10px/1.5 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#686961}
+.dc-sheet{width:100%;max-width:370px;background:#fff;border:1px solid #e2dfd5;box-shadow:0 30px 50px -30px #191a1859;padding:20px;text-align:left}
+.dc-label{display:flex;justify-content:space-between;gap:10px;font:10px/1.4 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#77786f}
+.dc-big{font:400 clamp(30px,3.4vw,42px)/1 'Instrument Serif',Georgia,serif;letter-spacing:-.02em}
+.dc-chips{display:flex;flex-wrap:wrap;gap:6px}
+.dc-chips span{border:1px solid #d5d2c8;padding:6px 10px;font-size:12px;line-height:1}
+.dc-chips span.on{background:#191a18;border-color:#191a18;color:#fff}
+.dc-btn{display:block;background:#454dff;color:#fff;text-align:center;padding:12px;font-size:12px;font-weight:600;margin-top:16px}
+.dc-rule{border:0;border-top:1px dashed #c8c6bd;margin:16px 0}
+.dc-row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid #eeece5;font-size:13px}
+.dc-row:last-child{border-bottom:0}
+
+.dc-route{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;margin:16px 0}
+.dc-route i{display:block;border-top:1px dashed #454dff;position:relative}
+.dc-route i:after{content:'✈';position:absolute;left:50%;top:-11px;transform:translateX(-50%);font-style:normal;color:#454dff;background:#fff;padding:0 6px;font-size:15px}
+.dc-route small{display:block;font-size:11px;color:#77786f;margin-top:4px}
+
+.dc-shop{width:100%;max-width:420px;display:grid;grid-template-columns:.9fr 1.1fr;background:#fff;border:1px solid #e2dfd5;box-shadow:0 30px 50px -30px #191a1859}
+.dc-gown{background:#eadfda;display:grid;place-items:end center;padding:16px 10px 0}
+.dc-gown svg{width:82%;height:auto;display:block}
+.dc-panel{padding:16px;text-align:left}
+.dc-panel .dc-row{font-size:12px}
+.dc-sw{width:28px;height:16px;border-radius:9px;background:#3f9368;position:relative;flex:none}
+.dc-sw:after{content:'';position:absolute;right:2px;top:2px;width:12px;height:12px;border-radius:50%;background:#fff}
+.dc-sw.off{background:#c8c6bd}.dc-sw.off:after{right:auto;left:2px}
+
+.dc-steps{list-style:none;margin:14px 0 0;padding:0;counter-reset:s}
+.dc-steps li{counter-increment:s;display:flex;gap:10px;align-items:center;padding:7px 0;font-size:13px}
+.dc-steps li:before{content:counter(s);width:20px;height:20px;border-radius:50%;border:1px solid #454dff;color:#454dff;display:grid;place-items:center;font:10px 'DM Mono',monospace;flex:none}
+
+.dc-say{margin:6px 0 0;font:400 23px/1.25 'Instrument Serif',Georgia,serif}
+.dc-say em{font-style:italic;color:#454dff;border-bottom:1px solid #454dff55}
+
+.dc-ticket{max-width:300px;transform:rotate(-1.5deg);font:12px/1.5 'DM Mono',monospace}
+.dc-ticket .dc-row{border-bottom:0;padding:5px 0;font-size:12px}
+.dc-ok{display:flex;justify-content:space-between;color:#3f9368;text-transform:uppercase;letter-spacing:.08em;font-size:11px}
+
+.dc-sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:14px}
+.dc-sizes span{border:1px solid #d5d2c8;text-align:center;padding:9px 0;font-size:12px}
+.dc-sizes span.on{border-color:#191a18;box-shadow:inset 0 0 0 1px #191a18}
+
+@media(max-width:640px){.dc-body{min-height:300px;padding:18px}.dc-shop{grid-template-columns:1fr}.dc-gown{padding-top:12px}.dc-gown svg{width:44%}}
