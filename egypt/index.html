@@ -160,6 +160,17 @@ document.getElementById('year').textContent=new Date().getFullYear();
 t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',String(o));t.textContent=o?'CLOSE −':'MENU +'});
 n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');t.setAttribute('aria-expanded','false');t.textContent='MENU +'})})})();
 </script>
+<script>
+(function(){
+ if(!window.matchMedia('(pointer:fine)').matches||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ var cursor=document.createElement('div');cursor.className='irsha-cursor';cursor.setAttribute('aria-hidden','true');cursor.innerHTML='<span></span>';document.body.appendChild(cursor);
+ var visible=false;
+ window.addEventListener('pointermove',function(e){cursor.style.transform='translate3d('+e.clientX+'px,'+e.clientY+'px,0)';if(!visible){cursor.classList.add('is-visible');visible=true;document.documentElement.classList.add('has-cursor');}},{passive:true});
+ window.addEventListener('pointerdown',function(){cursor.classList.add('is-down')});
+ window.addEventListener('pointerup',function(){cursor.classList.remove('is-down')});
+ document.querySelectorAll('a,button,[role="button"]').forEach(function(el){el.addEventListener('pointerenter',function(){cursor.classList.add('is-hover')});el.addEventListener('pointerleave',function(){cursor.classList.remove('is-hover')})});
+})();
+</script>
 <script src="../assets/config.js" defer></script>
 <script src="../assets/lead.js" defer></script>
 </body>

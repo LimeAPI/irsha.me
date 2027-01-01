@@ -106,7 +106,7 @@ footer .wrap{max-width:1500px}
 .irsha-cursor span:after{content:'';position:absolute;width:4px;height:4px;background:#fff;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}
 .irsha-cursor.is-hover span{transform:scale(1.55);background:#ffffff1f}
 .irsha-cursor.is-down span{transform:scale(.75);background:#ffffff33}
-@media(pointer:fine){body{cursor:none}a,button{cursor:none}input,textarea{cursor:text}}
+@media(pointer:fine){html.has-cursor body,html.has-cursor a,html.has-cursor button{cursor:none}input,textarea{cursor:text}}
 .talkingo-art{background:#e2e0ed!important;overflow:hidden;isolation:isolate}
 .talkingo-art-grid{position:absolute;inset:0;background-image:linear-gradient(#191a1810 1px,transparent 1px),linear-gradient(90deg,#191a1810 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(120deg,#000,transparent 80%)}
 .talkingo-orbit{position:absolute;border:1px solid #454dff45;border-radius:50%;aspect-ratio:1}
